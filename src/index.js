@@ -7,7 +7,7 @@ app.get('/', (req, res) => {
 })
 
 app.get('/contact', (req, res) => {
-    res.send('About ')
+    res.send('About page')
 })
 
 
